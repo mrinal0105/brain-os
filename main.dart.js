@@ -10301,10 +10301,14 @@ q=A.bUR(A.boX(A.dl(q,0,null).gdd()))
 $.ai6=!0
 $.ahM=new A.axQ(q,B.yV)
 $.u4.aew()
-q=t.N
 s=2
-return A.h(A.aGz(A.E(["x-app-version","1.0.0"],q,q),"sb_publishable_OYDGC7WwxJBDlT0Rrqxl6g_rfBJS8ie","https://jotvvpjavgplsffetaec.supabase.co"),$async$bi0)
-case 2:q=A.bEH()
+return A.h(A.aGz("sb_publishable_OYDGC7WwxJBDlT0Rrqxl6g_rfBJS8ie","https://jotvvpjavgplsffetaec.supabase.co"),$async$bi0)
+case 2:q=$.a2().b
+q===$&&A.a()
+q=q.CW
+q===$&&A.a()
+q.b.n(0,"x-app-version","1.0.0")
+q=A.bEH()
 if($.ac==null)A.aJd()
 p=$.ac
 p.toString
@@ -39725,8 +39729,8 @@ aFf:function aFf(a){this.b=a},
 aFe:function aFe(a){this.a=a
 this.b=$},
 aA0:function aA0(){},
-aGz(a6,a7,a8){var s=0,r=A.q(t._k),q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5
-var $async$aGz=A.m(function(a9,b0){if(a9===1)return A.n(b0,r)
+aGz(a6,a7){var s=0,r=A.q(t._k),q,p,o,n,m,l,k,j,i,h,g,f,e,d,c,b,a,a0,a1,a2,a3,a4,a5
+var $async$aGz=A.m(function(a8,a9){if(a8===1)return A.n(a9,r)
 for(;;)switch(s){case 0:a5=$.a2()
 if(a5.a){$.bqe().bk(B.hH,"Supabase is already initialized. Skipping reinitialization.",null,null)
 q=a5
@@ -39737,29 +39741,28 @@ p.bk(B.hG,"Initialize Supabase v2.18.5",null,null)
 o=new A.aFe(new A.bA(new A.ax($.aB,t.V),t.h))
 o.HQ()
 n=B.a55.aRm(o)
-if(n.d==null){o=B.h.gY(A.dl(a8,0,null).glj().split("."))
+if(n.d==null){o=B.h.gY(A.dl(a7,0,null).glj().split("."))
 n=n.aRk(new A.aFf("sb-"+o+"-auth-token"))}a5.r=B.z5
 o=t.N
 m=A.cp($.bAj(),o,o)
-m.E(0,a6)
 l=A.he("supabase.supabase")
-k=a8+"/rest/v1"
-j=A.cd(a8+"/realtime/v1","http","ws")
-i=a8+"/auth/v1"
-h=a8+"/storage/v1"
-g=a8+"/functions/v1"
+k=a7+"/rest/v1"
+j=A.cd(a7+"/realtime/v1","http","ws")
+i=a7+"/auth/v1"
+h=a7+"/storage/v1"
+g=a7+"/functions/v1"
 f=A.cp($.bAk(),o,o)
 f.E(0,m)
 m=new A.aK_()
 A.f8(null,t.H)
-e=new A.a41(a7,B.YO,k,j,i,h,g,f,null,m,!1,null,new A.alu(),l)
+e=new A.a41(a6,B.YO,k,j,i,h,g,f,null,m,!1,null,new A.alu(),l)
 d=A.bVh()
 c=d==null?new A.WT(A.b([],t.W)):d
 e.as=c
 d=n.c
 b=A.cp(A.mF(f,o,o),o,o)
-b.n(0,"apikey",a7)
-b.n(0,"Authorization","Bearer "+a7)
+b.n(0,"apikey",a6)
+b.n(0,"Authorization","Bearer "+a6)
 a=t.FB
 a0=A.buC(!1,a)
 a=A.buC(!0,a)
@@ -39792,10 +39795,10 @@ b.wp()
 b.aET()
 e.at=b
 d=e.gay3()
-b=e.z=new A.GE(c,a7,d,!1)
-d=new A.GE(c,a7,d,!0)
+b=e.z=new A.GE(c,a6,d,!1)
+d=new A.GE(c,a6,d,!0)
 e.Q=d
-A.bV3(a7,l)
+A.bV3(a6,l)
 a=A.cp(A.mF(f,o,o),o,o)
 a0=A.he("supabase.postgrest")
 a1=A.buX(B.b1U,t.S)
@@ -39823,9 +39826,9 @@ k.bk(B.hG,"Initialize SupabaseStorageClient v2.8.1 with url: "+h+", retryAttempt
 k.bk(B.cD,"Initialize with headers: "+m.j(0),null,null)
 e.ay!==$&&A.aL()
 e.ay=g
-g=A.E(["apikey",a7],o,t.z)
+g=A.E(["apikey",a6],o,t.z)
 m=A.t(o,o)
-m.n(0,"apikey",a7)
+m.n(0,"apikey",a6)
 m.E(0,A.mF(f,o,o))
 o=A.bK_(j,B.a3M,null,null,m,b,null,g,B.tG,null)
 e.ch!==$&&A.aL()
